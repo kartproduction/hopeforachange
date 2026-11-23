@@ -517,7 +517,7 @@ footer small{display:block;color:#999;margin-top:10px}
     <div><h4>Write Me:</h4><a href="mailto:khadanacharya@gmail.com">khadanacharya@gmail.com</a></div>
     <div><h4>Find Me:</h4>33 Pinecrest Dr, Essex, VT 05452</div>
   </div>
-  <small>© 2016–2026 Hope For A Change by <a href=" https://kartproduction.github.io/kart/" target="_blank" rel="noopener"> Kart Production </a>. All rights reserved. Photographs may not be reused without permission. Short quotes are welcome with credit and a link.</small>
+  <small>© <span class="yr" data-start="2016">2016–2026</span> Hope For A Change by <a href=" https://kartproduction.github.io/kart/" target="_blank" rel="noopener"> Kart Production </a>. All rights reserved. Photographs may not be reused without permission. Short quotes are welcome with credit and a link.</small>
 </footer>
 
 <button class="top" aria-label="Back to top">↑</button>
@@ -671,5 +671,6 @@ footer small{display:block;color:#999;margin-top:10px}
   }catch(x){}
 })();
 </script>
+<script>document.querySelectorAll(".yr").forEach(function(e){var s=+e.dataset.start||2026,y=new Date().getFullYear();e.textContent=y>s?s+"–"+y:s});</script>
 </body>
 </html>
