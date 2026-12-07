@@ -28,6 +28,7 @@ A single page with these sections:
 - **About Project:** an essay on how photography can change the world
 - **Contact:** a contact form
 - **Gallery:** a photo gallery with a zoom control
+- **PDFs:** the research paper and the statement of purpose, linked from the Projects posts (they include graphic war photographs, and the posts say so)
 
 ## How to cite this project
 
@@ -35,14 +36,15 @@ A single page with these sections:
 
 ## How it was made
 
-A static single-page website hosted on GitHub Pages. It uses anchor navigation, a responsive layout, and a light and dark theme toggle. The images live in an `images/` folder.
+A static single-page website hosted on GitHub Pages. It uses anchor navigation, a responsive layout, and a light and dark theme toggle. The images live in an `images/` folder and the two PDFs in `files/`. The contact form opens the visitor's email app.
 
 ## License
 
 Copyright (c) 2016-2026 Kart Production. All rights reserved.
 
 - You may quote short excerpts for research, teaching, review, or news reporting, if you credit "Hope For A Change by Kart Production" and link to the original page.
-- Photographs may not be downloaded, reused, edited, or published elsewhere without written permission. People who appear in the photographs have not given permission for their images to be reused by others.
+- Original photographs may not be downloaded, reused, edited, or published elsewhere without written permission. People who appear in the photographs have not given permission for their images to be reused by others.
+- Photographs and images credited to others, including those inside the PDFs, belong to their owners and are not licensed by this project.
 - The website code and text may not be copied or republished without written permission.
 
 See [LICENSE](LICENSE) for the full terms.
